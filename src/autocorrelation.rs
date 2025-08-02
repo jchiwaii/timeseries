@@ -1,3 +1,5 @@
+// This module provides a function to calculate the autocorrelation of a time series data.
+
 use std::f64;
 
 fn mean(data :&Vec<f64>) -> f64 {
